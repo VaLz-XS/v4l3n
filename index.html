@@ -1,405 +1,82 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VaLen🤭</title>
-<link rel="icon" type="image/png" href="logo.png">
-<link rel="shortcut icon" href="logo.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xIC0zIDExMCAxMTAiIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIj48cmVjdCB4PSItMSIgeT0iLTMiIHdpZHRoPSIxMTAiIGhlaWdodD0iMTEwIiByeD0iMjIiIGZpbGw9IiNmNGY0ZjYiLz48cGF0aCBkPSJNNTUgMTAgTDU4IDIwIEw2OCAyMyBMNTggMjYgTDU1IDM2IEw1MiAyNiBMNDIgMjMgTDUyIDIwIFoiIGZpbGw9IiMwZDBkMGQiLz48cGF0aCBkPSJNMjIgMzUgTDQ1IDkyIEw2MiA1MiBMNTIgMzUgTDQ1IDY4IEwzMiAzNSBaIiBmaWxsPSIjMGQwZDBkIi8+PHBhdGggZD0iTTY1IDM1IEw5NSAyOCBDMTAyIDI3IDEwNCAzNCA5OCAzOCBMNjQgNTQgWiIgZmlsbD0iIzBkMGQwZCIvPjxwYXRoIGQ9Ik04IDc4IEMyIDg4IDE4IDk2IDQyIDkxIEMzMCA5MiAxNiA4OCAyMCA4MCBDMjIgNzUgMzQgNzIgNDQgNzEgQzI0IDcxIDEyIDczIDggNzggWiIgZmlsbD0iIzBkMGQwZCIvPjxwYXRoIGQ9Ik05NiAyOCBDMTAyIDI2IDEwNiAzMSAxMDAgMzggQzk0IDQ0IDgyIDUyIDcyIDU4IEM4NSA0OSA5NCAzOSA5MyAzNCBDOTIgMzEgODYgMzIgODAgMzQgWiIgZmlsbD0iIzBkMGQwZCIvPjxwYXRoIGQ9Ik0yMiA2NiBMMjMuNSA3MC41IEwyOCA3MiBMMjMuNSA3My41IEwyMiA3OCBMMjAuNSA3My41IEwxNiA3MiBMMjAuNSA3MC41IFoiIGZpbGw9IiMwZDBkMGQiLz48L3N2Zz4=">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<noscript><style>#load{display:none}</style></noscript>
-
-<div id="load" role="dialog" aria-modal="true" aria-label="Selamat datang">
-  <div class="win ld">
-    <div class="bar"><span>wait.exe</span></div>
-    <div class="body">
-      <h2>VaLen</h2>
-      <p id="ldt">Memuat tampilan…</p>
-      <div class="track" id="trk" aria-hidden="true"></div>
-      <div class="pct" id="pct">0%</div>
-      <button type="button" id="masukBtn" class="halo-btn" hidden>
-        Selamat datang, klik untuk membuka beranda
-      </button>
-    </div>
-  </div>
+<div class="bg-decor" aria-hidden="true">
+  <div class="diag-shape shape-1"></div><div class="diag-shape shape-2"></div><div class="diag-shape shape-3"></div>
+  <div class="corner-top-left"></div><div class="corner-bottom-right"></div>
+  <div class="dots dots-tl"></div><div class="dots dots-bl"></div>
+  <div class="tech-line tl-top"></div><div class="stripes st-top"><span></span><span></span><span></span></div>
+  <div class="tech-line tl-bottom"></div><div class="stripes st-bottom"><span></span><span></span><span></span></div>
+  <svg class="star" viewBox="0 0 24 24" style="width:22px;height:22px;top:14%;left:8%;--dur:9s;--spin:18s;--delay:0s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:30px;height:30px;top:20%;left:28%;--dur:11s;--spin:25s;--delay:-2s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:18px;height:18px;top:32%;right:7%;--dur:8s;--spin:15s;--delay:-1s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:26px;height:26px;bottom:12%;right:11%;--dur:13s;--spin:22s;--delay:-4s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:16px;height:16px;bottom:24%;left:6%;--dur:10s;--spin:16s;--delay:-3s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:20px;height:20px;top:48%;left:18%;--dur:12s;--spin:28s;--delay:-5s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:14px;height:14px;top:60%;right:22%;--dur:7.5s;--spin:14s;--delay:-2.5s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:24px;height:24px;bottom:8%;left:36%;--dur:14s;--spin:30s;--delay:-6s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:12px;height:12px;top:8%;right:38%;--dur:6.5s;--spin:12s;--delay:-1.5s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
+  <svg class="star" viewBox="0 0 24 24" style="width:19px;height:19px;bottom:40%;right:4%;--dur:10.5s;--spin:20s;--delay:-3.5s"><path d="M12 0L14.5 9.5 24 12 14.5 14.5 12 24 9.5 14.5 0 12 9.5 9.5Z"/></svg>
 </div>
-<audio id="valenSfx" src="valen.mp3" preload="auto"></audio>
-
-<main>
-  <header class="top">
-    <div class="win">
-      <div class="bar"><span>valen.exe</span>
-        <button class="menu-btn" id="mb" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 16" width="20" height="16" aria-hidden="true"><path d="M2 3h16M2 8h16M2 13h16" stroke="currentColor" stroke-width="3"/></svg></button>
-      </div>
-    </div>
-    <nav class="win menu" id="menu" hidden aria-label="Menu halaman">
-      <a href="#beranda">Beranda</a>
-      <a href="#proyek">Proyek</a>
-      <a href="#musik">Musik</a>
-      <a href="#game">Game</a>
-      <a href="#tentang">Tentang</a>
-      <a href="#api">API Developer</a>
-      <a href="#pairing">Pairing Bot</a>
-      <a href="#global">Chat Global</a>
-      <a href="#downloader">Downloader</a>
-      <a href="#kontak">Kontak</a>
-    </nav>
-  </header>
-
-  <div class="profile-bar" id="profileBar" hidden>
-    <img src="logo.png" id="userAvatar" alt="Avatar">
-    <span id="userName">User</span>
-    <span id="userTitleDisplay" style="font-size: 10px; padding: 2px 6px; border-radius: 4px; font-weight: bold; margin: 0 6px; display: none;"></span>
-    <span id="userTagDisplay" style="font-family: monospace; color: #888; font-weight: bold; display: none;">#0</span>
-    <button type="button" id="logoutBtn">Logout</button>
+<header class="hero">
+  <div class="logo-banner">
+    <svg class="v-logo" viewBox="0 0 120 120" aria-hidden="true">
+      <path d="M55 10 L58 20 L68 23 L58 26 L55 36 L52 26 L42 23 L52 20 Z" fill="#0d0d0d"/>
+      <path d="M22 35 L45 92 L62 52 L52 35 L45 68 L32 35 Z" fill="#0d0d0d"/>
+      <path d="M65 35 L95 28 C102 27 104 34 98 38 L64 54 Z" fill="#0d0d0d"/>
+      <path d="M8 78 C2 88 18 96 42 91 C30 92 16 88 20 80 C22 75 34 72 44 71 C24 71 12 73 8 78 Z" fill="#0d0d0d"/>
+      <path d="M96 28 C102 26 106 31 100 38 C94 44 82 52 72 58 C85 49 94 39 93 34 C92 31 86 32 80 34 Z" fill="#0d0d0d"/>
+      <path d="M22 66 L23.5 70.5 L28 72 L23.5 73.5 L22 78 L20.5 73.5 L16 72 L20.5 70.5 Z" fill="#0d0d0d"/>
+    </svg>
+    <div class="divider-vertical"></div>
+    <h1 class="brand-title">Valygy</h1>
   </div>
-
-  <!-- SECTION BERANDA (VIDEO HERO) -->
-  <section class="hero video-hero" data-view="beranda" aria-label="Perkenalan">
-    <!-- VIDEO BACKGROUND -->
-    <video id="bgVideo" autoplay muted loop playsinline poster="logo.png">
-      <source src="intro.mp4" type="video/mp4">
-    </video>
-    
-    <!-- OVERLAY GELAP BIAR TEKS KEBACA -->
-    <div class="video-overlay"></div>
-
-    <!-- KONTEN DI ATAS VIDEO -->
-    <div class="video-content">
-      <h1>VaLen</h1>
-      <p>Saya membuat bot WhatsApp multi device. Tiga bot sudah dibuat, satu masih dikerjakan.</p>
-      
-      <!-- Kotak Chat lu tetep ada di sini -->
-      <div class="screen chat" id="chatBox" aria-live="polite"></div>
-      <form class="chat-input" id="chatForm">
-        <span class="prompt">></span>
-        <input type="text" id="chatInput" placeholder="Ketik .menu untuk mulai..." autocomplete="off">
-        <button type="submit">Kirim</button>
-      </form>
-    </div>
-  </section>
-
-  <section class="grid" data-view="proyek" aria-label="Proyek">
-    <article class="win proj">
-      <div class="bar"><span>kurumi_md.bot</span><i class="btn"></i></div>
-      <div class="body">
-        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" fill="#1c2a8a"/><path d="M28 8l5.6 13.2 14.4 1.2-11 9.4 3.4 14L28 38l-12.4 7.8 3.4-14-11-9.4 14.4-1.2z" fill="#f2d94e" stroke="#14141c" stroke-width="2" stroke-linejoin="round"/></svg>
-        <h3>Kurumi MD</h3>
-        <p>Bot dengan fitur paling lengkap, memakai API global.</p>
-        <dl><dt>Versi</dt><dd>0.1</dd><dt>Fitur</dt><dd>1500+</dd><dt>Rating</dt><dd>4,4</dd></dl>
-        <span class="tag">sudah rilis</span>
-      </div>
-    </article>
-    <article class="win proj">
-      <div class="bar"><span>tenka_md.bot</span><i class="btn"></i></div>
-      <div class="body">
-        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" fill="#0f7f7a"/><circle cx="28" cy="28" r="14" fill="#f2d94e" stroke="#14141c" stroke-width="2"/><path d="M28 6v8M28 42v8M6 28h8M42 28h8" stroke="#14141c" stroke-width="3"/></svg>
-        <h3>Tenka MD</h3>
-        <p>Bot ringan dengan fitur dasar, memakai API global.</p>
-        <dl><dt>Versi</dt><dd>0.1</dd><dt>Fitur</dt><dd>150+</dd><dt>Rating</dt><dd>4,9</dd></dl>
-        <span class="tag">sudah rilis</span>
-      </div>
-    </article>
-    <article class="win proj">
-      <div class="bar"><span>sora_md.bot</span><i class="btn"></i></div>
-      <div class="body">
-        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" fill="#5a3d8a"/><path d="M16 38a8 8 0 010-16 11 11 0 0121-3 9 9 0 011 19z" fill="#fff" stroke="#14141c" stroke-width="2" stroke-linejoin="round"/></svg>
-        <h3>Sora MD</h3>
-        <p>Bot premium, sekitar 95% berbasis scrape penuh.</p>
-        <dl><dt>Versi</dt><dd>beta</dd><dt>Fitur</dt><dd>9999</dd><dt>Rating</dt><dd>belum ada</dd></dl>
-        <span class="tag soon">segera hadir</span>
-      </div>
-    </article>
-  </section>
-
-  <section class="win" data-view="musik" aria-label="Musik">
-    <div class="bar"><span>musik.exe</span><i class="btn"></i><i class="btn"></i></div>
-    <div class="body musik">
-      <div id="libraryView">
-        <div class="musik-header">
-          <h2>Pustaka Lagu</h2>
-          <input type="text" id="searchBox" class="search-box" placeholder="Cari lagu..." autocomplete="off">
-        </div>
-        <div class="song-grid" id="songGrid">
-          <div class="song-card" data-src="bye.mp3" data-title="Bye" data-artist="Ariana Grande">
-            <img src="bye.jpg" alt="Cover Bye"><div class="card-title">Bye</div>
-          </div>
-          <div class="song-card" data-src="1000X.mp3" data-title="1000X" data-artist="Ghea Indrawari">
-            <img src="1000X.jpg" alt="Cover 1000X"><div class="card-title">1000X</div>
-          </div>
-          <div class="song-card" data-src="merry.mp3" data-title="Merry Christmas, Please Don't Call" data-artist="Bleachers">
-            <img src="merry.jpg" alt="Cover Merry Christmas"><div class="card-title">Merry Christmas</div>
-          </div>
-          <div class="song-card" data-src="illdoit.mp3" data-title="I'll Do It" data-artist="Heidi Montag">
-            <img src="illdoit.jpg" alt="Cover I'll Do It"><div class="card-title">I'll Do It</div>
-          </div>
-          <div class="song-card" data-src="bersenja.mp3" data-title="Bersenja Gurau" data-artist="Raim Laode">
-            <img src="bersenja.jpg" alt="Cover Bersenja Gurau"><div class="card-title">Bersenja Gurau</div>
-          </div>
-          <div class="song-card" data-src="chandelier.mp3" data-title="Chandelier" data-artist="Sia">
-            <img src="chandelier.jpg" alt="Cover Chandelier"><div class="card-title">Chandelier</div>
-          </div>
-          <div class="song-card" data-src="great.mp3" data-title="Great Expectation" data-artist="Sienna Spiro">
-            <img src="great.jpg" alt="Cover Great Expectation"><div class="card-title">Great Expectation</div>
-          </div>
-          <div class="song-card" data-src="are.mp3" data-title="Everything U Are" data-artist="Hindia">
-            <img src="are.jpg" alt="Cover Everything U Are"><div class="card-title">Everything U Are</div>
-          </div>
-          <div class="song-card" data-src="cure.mp3" data-title="The Cure" data-artist="Olivia Rodrigo">
-            <img src="cure.jpg" alt="Cover The Cure"><div class="card-title">The Cure</div>
-          </div>
-          <div class="song-card" data-src="away.mp3" data-title="The One That Got Away" data-artist="Katy Perry">
-            <img src="away.jpg" alt="Cover The One That Got Away"><div class="card-title">The One That Got Away</div>
-          </div>
-          <div class="song-card" data-src="tarot.mp3" data-title="Tarot" data-artist=".Feast">
-            <img src="tarot.jpg" alt="Cover Tarot"><div class="card-title">Tarot</div>
-          </div>
-          <div class="song-card" data-src="letdown.mp3" data-title="Let Down" data-artist="Radiohead">
-            <img src="letdown.jpg" alt="Cover Let Down"><div class="card-title">Let Down</div>
-          </div>
-          <div class="song-card" data-src="treat.mp3" data-title="Treat You Better" data-artist="Shawn Mendes">
-            <img src="treat.jpg" alt="Cover Treat You Better"><div class="card-title">Treat You Better</div>
-          </div>
-          <div class="song-card" data-src="beauty.mp3" data-title="Beauty and a Beat" data-artist="Justin Bieber ft. Nicki Minaj">
-            <img src="beauty.jpg" alt="Cover Beauty and a Beat"><div class="card-title">Beauty and a Beat</div>
-          </div>
-        </div>
-      </div>
-      
-      <div id="playerView" hidden>
-        <div class="player-header">
-          <button type="button" class="back-btn" id="backBtn">← Kembali</button>
-          <button type="button" id="keepAwakeBtn" class="keep-awake-btn" aria-label="Jaga layar tetap hidup">
-            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-            Jaga Layar
-          </button>
-        </div>
-        <h2 id="nowPlayingTitle">Judul Lagu</h2>
-        <p class="musik-sub" id="nowPlayingArtist">Artis</p>
-        <audio id="lagu" preload="metadata"></audio>
-        <div class="player">
-          <button type="button" id="playBtn" class="play-btn" aria-label="Putar lagu">▶</button>
-          <button type="button" id="loopBtn" class="play-btn" style="width: 35px; height: 35px; display: grid; place-items: center; background: transparent; color: var(--star); border-color: var(--star);" aria-label="Ulangi lagu">
-            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M17 2.1l4 4-4 4"></path>
-              <path d="M3 12.2v-2a4 4 0 0 1 4-4h12.8"></path>
-              <path d="M7 21.9l-4-4 4-4"></path>
-              <path d="M21 11.8v2a4 4 0 0 1-4 4H4.2"></path>
-            </svg>
-          </button>
-          <div class="player-info">
-            <div class="player-title" id="playerTitle">Judul Lagu — Artis</div>
-            <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="Geser lagu">
-            <div class="player-time"><span id="tCur">0:00</span> / <span id="tDur">0:00</span></div>
-          </div>
-        </div>
-        <div class="lyrics-wrap" id="lyricsBox">
-          <div class="lyrics-inner" id="lyricsInner"></div>
-        </div>
-        <div class="tap-sync" id="tapSync">
-          <button type="button" id="tapStart">
-            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
-            Mulai Tap Sync
-          </button>
-          <button type="button" id="tapHit" class="tap-hit" hidden>
-            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-            TAP (baris berikutnya)
-          </button>
-          <button type="button" id="tapDone" hidden>
-            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
-            Selesai & Copy
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="win" data-view="game" aria-label="Game">
-    <div class="bar"><span>game.exe</span><i class="btn"></i><i class="btn"></i></div>
-    <div class="body" style="display:grid;gap:14px">
-      <h2>Dino Run</h2>
-      <p class="musik-sub">Tekan <b>Spasi</b> atau <b>Klik/Tap</b> layar untuk loncat.</p>
-      <div class="game-container">
-        <canvas id="dinoCanvas"></canvas>
-        <div class="game-overlay" id="gameOverlay">
-          <div id="gameOverText">Game Over</div>
-          <button type="button" id="restartBtn">Main Lagi</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="win about" data-view="tentang">
-    <div class="bar"><span>tentang.txt</span><i class="btn"></i></div>
-    <div class="body">
-      <p>Saya VaLen. Saya suka membuat bot yang benar-benar dipakai orang di WhatsApp dan lain lain, dari yang sederhana sampai yang kompleks.</p>
-      <p>Setiap bot punya rilis sendiri, jadi kamu bisa pilih yang sesuai kebutuhan.</p>
-    </div>
-  </section>
-
-  <section class="win" data-view="api" aria-label="API Developer">
-    <div class="bar"><span>api_dev.exe</span><i class="btn"></i><i class="btn"></i></div>
-    <div class="body">
-      <h2>VaLen API</h2>
-      <p class="musik-sub" style="margin-bottom: 16px;">Integrasikan bot WhatsApp buatanmu dengan API VaLen. Kirim pesan secara otomatis dari aplikasi web atau servermu.</p>
-
-      <div class="box" style="margin-bottom: 20px;">
-        <span class="title">1. Generate API Key</span>
-        <p style="font-size: 13px; margin-bottom: 10px;">Dapatkan API Key unik untuk mengakses endpoint kami.</p>
-        <div style="display: flex; gap: 8px;">
-          <input type="text" id="apiName" placeholder="Nama aplikasi/bot kamu..." style="flex: 1; padding: 8px; font-family: 'IBM Plex Mono', monospace; background: var(--screen); color: var(--screen-text); border: 2px solid var(--lo);">
-          <button type="button" id="btnGenerateKey" style="padding: 8px 16px; font-family: 'Pixelify Sans', monospace; font-weight: bold; cursor: pointer; background: var(--star); color: #14141c; border: 2px solid var(--ink);">Generate</button>
-        </div>
-        <div id="keyResult" style="margin-top: 12px; display: none;">
-          <p style="color: var(--screen-text); font-size: 13px;">API Key kamu (Simpan baik-baik!):</p>
-          <code id="generatedKey" style="display: block; padding: 8px; background: #000; color: #7dffa8; border: 1px dashed #7dffa8; margin-top: 4px; word-break: break-all;"></code>
-        </div>
-      </div>
-
-      <div class="box" style="margin-bottom: 20px;">
-        <span class="title">2. Dokumentasi Endpoint</span>
-        <p style="font-size: 13px; margin-bottom: 10px;">Gunakan API Key di atas pada header <code style="color: var(--star);">x-api-key</code>.</p>
-        <div style="background: #000; padding: 12px; border: 1px solid var(--lo); font-size: 12px; line-height: 1.6;">
-          <span style="color: #ff5a5a;">POST</span> <span style="color: #fff;">https://api.v4l3n.web.id/send</span><br><br>
-          <span style="color: #55535c;">// Headers</span><br>
-          {<br>
-          &nbsp;&nbsp;"Content-Type": "application/json",<br>
-          &nbsp;&nbsp;"x-api-key": <span style="color: #7dffa8;">"valen_sk_xxx..."</span><br>
-          }<br><br>
-          <span style="color: #55535c;">// Body</span><br>
-          {<br>
-          &nbsp;&nbsp;"number": <span style="color: #7dffa8;">"628123456789"</span>,<br>
-          &nbsp;&nbsp;"message": <span style="color: #7dffa8;">"Halo dari API VaLen!"</span><br>
-          }
-        </div>
-      </div>
-
-      <div class="box">
-        <span class="title">3. Playground (Simulasi)</span>
-        <p style="font-size: 13px; margin-bottom: 10px;">Tes API secara langsung (hanya simulasi karena backend belum terhubung).</p>
-        <input type="text" id="testNumber" placeholder="Nomor WA (cth: 628123...)" style="width: 100%; padding: 8px; margin-bottom: 8px; font-family: 'IBM Plex Mono', monospace; background: var(--screen); color: var(--screen-text); border: 2px solid var(--lo);">
-        <textarea id="testMessage" placeholder="Pesan yang mau dikirim..." rows="3" style="width: 100%; padding: 8px; margin-bottom: 8px; font-family: 'IBM Plex Mono', monospace; background: var(--screen); color: var(--screen-text); border: 2px solid var(--lo); resize: vertical;"></textarea>
-        <button type="button" id="btnTestApi" style="width: 100%; padding: 10px; font-family: 'Pixelify Sans', monospace; font-weight: bold; cursor: pointer; background: var(--bar); color: #fff; border: 2px solid var(--ink);">Kirim Request</button>
-        
-        <div id="apiResponse" style="margin-top: 12px; display: none;">
-          <p style="font-size: 12px; color: #55535c; margin-bottom: 4px;">Response:</p>
-          <pre id="responseText" style="background: #000; padding: 10px; border: 1px solid var(--lo); color: #7dffa8; font-size: 12px; overflow-x: auto;"></pre>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="win" data-view="pairing" aria-label="Pairing Bot">
-    <div class="bar"><span>pairing.exe</span><i class="btn"></i><i class="btn"></i></div>
-    <div class="body">
-      <h2>SORA MD Pairing</h2>
-      <p class="musik-sub" style="margin-bottom: 16px;">Hubungkan nomor WhatsApp Anda ke bot SORA MD. Masukkan nomor di bawah untuk mendapatkan kode pairing.</p>
-
-      <div class="box" style="margin-bottom: 20px;">
-        <span class="title">Input Nomor</span>
-        <div style="display: flex; gap: 8px;">
-          <input type="tel" id="waNumber" placeholder="Contoh: 6285143200550" style="flex: 1; padding: 8px; font-family: 'IBM Plex Mono', monospace; background: var(--screen); color: var(--screen-text); border: 2px solid var(--lo); outline: none;">
-          <button type="button" id="btnPairing" style="padding: 8px 16px; font-family: 'Pixelify Sans', monospace; font-weight: bold; cursor: pointer; background: var(--star); color: #14141c; border: 2px solid var(--ink);">Minta Kode</button>
-        </div>
-      </div>
-
-      <div class="box" id="pairingResult" style="display: none;">
-        <span class="title" style="color: var(--star);">Kode Pairing Anda</span>
-        <p style="font-size: 13px; margin-bottom: 10px;">Buka WhatsApp > Perangkat Tertaut > Tautkan dengan nomor telepon, lalu masukkan kode ini:</p>
-        <div id="pairingCodeDisplay" style="font-size: 28px; font-weight: bold; text-align: center; letter-spacing: 4px; color: #fff; background: #000; padding: 12px; border: 1px dashed var(--screen-text); font-family: 'Pixelify Sans', monospace;">----</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="win" data-view="global" aria-label="Chat Global">
-    <div class="bar"><span>global_chat.exe</span><i class="btn"></i><i class="btn"></i></div>
-    <div class="body">
-      <h2>Chat Global VaLen</h2>
-      <p class="musik-sub" style="margin-bottom: 16px;">Ngobrol bareng pengunjung lain secara real-time.</p>
-      
-      <div class="screen chat" id="globalChatBox" style="height: 350px; max-height: 350px; background: #0a0a0a; border: 1px solid #333;">
-        <!-- Pesan bakal muncul di sini -->
-      </div>
-      
-      <div class="chat-input" style="border-top: 2px solid #333;">
-        <input type="text" id="globalUser" placeholder="Nama" style="display:none;" readonly>
-        <input type="text" id="globalInput" placeholder="Ketik pesan..." autocomplete="off">
-        <button type="button" id="globalSendBtn">Kirim</button>
-      </div>
-    </div>
-  </section>
-
-  <section class="win" data-view="downloader" aria-label="Downloader">
-    <div class="bar"><span>downloader.exe</span><i class="btn"></i><i class="btn"></i></div>
-    <div class="body">
-      <h2>TikTok Downloader</h2>
-      <p class="musik-sub" style="margin-bottom: 16px;">Download video, foto, atau audio TikTok tanpa watermark.</p>
-
-      <div class="box" style="margin-bottom: 20px;">
-        <span class="title">Input Link</span>
-        <div style="display: flex; gap: 8px;">
-          <input type="text" id="tiktokUrl" placeholder="https://vt.tiktok.com/..." style="flex: 1; padding: 8px; font-family: 'IBM Plex Mono', monospace; background: var(--screen); color: var(--screen-text); border: 2px solid var(--lo); outline: none;">
-          <button type="button" id="btnTiktok" style="padding: 8px 16px; font-family: 'Pixelify Sans', monospace; font-weight: bold; cursor: pointer; background: var(--star); color: #14141c; border: 2px solid var(--ink);">Proses</button>
-        </div>
-      </div>
-
-      <div class="box" id="tiktokResult" style="display: none;">
-        <span class="title" style="color: var(--star);">Hasil Download</span>
-        <div style="text-align: center;">
-          <p id="tiktokTitle" style="font-size: 13px; margin-bottom: 8px; color: #fff; font-weight: bold;"></p>
-          <p id="tiktokAuthor" style="font-size: 12px; margin-bottom: 12px; color: #888;"></p>
-          
-          <video id="tiktokVideoPreview" controls style="max-width: 100%; max-height: 300px; border-radius: 8px; margin-bottom: 12px; display: none;"></video>
-          
-          <div id="tiktokPhotos" style="display: flex; gap: 8px; overflow-x: auto; margin-bottom: 12px;"></div>
-
-          <div id="tiktokButtons" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="win" data-view="kontak">
-    <div class="bar"><span>kontak.mail</span><i class="btn"></i></div>
-    <div class="body">
-      <h2>Mau pakai atau tanya bot?</h2>
-      <p><a class="mail" href="mailto:valz@via.tokyo.jp">valz@via.tokyo.jp</a></p>
-    </div>
-  </section>
-
-  <div class="task"><span>VaLen</span><span>Kurumi MD, Tenka MD, Sora MD</span></div>
+  <div class="version-row"><div class="version-line"></div><div class="version-badge"><span>v1.0.2</span></div><div class="version-line"></div></div>
+  <p class="tagline">Save anything, from anywhere.</p>
+</header>
+<main class="links-container">
+  <h2 class="section-label">// SYSTEM DIRECTORY &amp; PORTALS</h2>
+  <div class="portal-grid">
+    <a class="portal-card" href="https://v4l3n.web.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></svg>Utama</a>
+    <a class="portal-card" href="https://codekuoval.vercel.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg>Snippet</a>
+    <a class="portal-card" href="https://valmsc.vercel.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>Musik V1</a>
+    <a class="portal-card" href="https://e.oval.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Anime &amp; Musik</a>
+    <a class="portal-card" href="https://🗿.oval.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Web Gabrut</a>
+    <a class="portal-card" href="https://🇮🇩.oval.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H7v7l-3 2 3 2v7h2M15 3h2v7l3 2-3 2v7h-2"/></svg>Snippet &amp; API</a>
+    <a class="portal-card" href="https://apioval.vercel.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.1M7 17.5h.1"/></svg>REST API</a>
+    <a class="portal-card" href="https://ov.xo.je" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg>Short Link</a>
+  </div>
+  <h2 class="section-label">// CONTACT</h2>
+  <div class="portal-grid">
+    <a class="portal-card" href="https://t.me/vlygy" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L2 10l7 3 3 7zM9 13L22 2"/></svg>Telegram</a>
+    <a class="portal-card" href="https://wa.me/message/YEOR2I7QLKEEC1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 01-12.5 7.5L3 21l2-5.5a8.5 8.5 0 1116.5-4z"/></svg>WhatsApp</a>
+    <a class="portal-card" href="https://github.com/valygy" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.5v9M18 9.5c0 5-12 3-12 7"/></svg>GitHub</a>
+  </div>
+  <h2 class="section-label">// NPM</h2>
+  <div class="portal-grid">
+    <a class="portal-card" href="https://www.npmjs.com/package/@404oval/baileys" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>Baileys V1</a>
+    <a class="portal-card" href="https://www.npmjs.com/package/ovalxixi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>Baileys V2</a>
+  </div>
+  <h2 class="section-label">// DOMAINS</h2>
+  <div class="portal-grid">
+    <a class="portal-card" href="https://valz.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18"/></svg>valz<br>.my.id</a>
+    <a class="portal-card" href="https://vl.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18"/></svg>vl<br>.my.id</a>
+    <a class="portal-card" href="https://oval.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18"/></svg>oval<br>.my.id</a>
+    <a class="portal-card" href="https://valenmanga.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18"/></svg>valenmanga<br>.my.id</a>
+    <a class="portal-card" href="https://valenmusik.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18"/></svg>valenmusik<br>.my.id</a>
+    <a class="portal-card" href="https://valenanime.my.id" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18"/></svg>valenanime<br>.my.id</a>
+  </div>
 </main>
-
-<div id="tenka" role="button" tabindex="0" aria-label="Tenka chibi. Tekan untuk menyapa, geser untuk memindahkan">
-  <div class="say l" id="say" hidden></div>
-  <img src="tenka.webp" alt="" draggable="false" width="187" height="340">
-</div>
-
-<div id="loginModal" hidden>
-  <div class="win">
-    <div class="bar"><span>login.exe</span></div>
-    <div class="body">
-      <h3 style="margin-bottom:8px">Siapa Namamu?</h3>
-      <input type="text" id="inputName" placeholder="Masukkan nama..." autocomplete="off" style="width:100%; padding:8px; margin-bottom:8px; font-family:monospace;">
-      
-      <select id="inputTitle" style="width:100%; padding:8px; margin-bottom:8px; font-family:monospace; background:#0d0d0d; color:#ccc; border:1px solid #555;">
-        <option value="USER">USER</option>
-        <option value="NOLEP">NOLEP</option>
-        <option value="WIBU">WIBU</option>
-      </select>
-
-      <input type="file" id="inputFile" accept="image/*" style="font-size:12px; border:none; padding:0; margin-top:8px; width:100%;">
-      <button type="button" id="btnLogin" class="halo-btn" style="width:100%; margin-top:12px; animation:none;">Masuk</button>
-    </div>
-  </div>
-</div>
-
-<script src="https://js.puter.com/v2/"></script>
-<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
-<script src="script.js"></script>
+<footer>VALYGY SYSTEM &copy; 2026 // ALL PORTALS OPERATIONAL</footer>
 </body>
 </html>
