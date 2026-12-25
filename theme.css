@@ -1,0 +1,302 @@
+:root {
+  --desk: #f4f4f6;
+  --win: #f4f4f6;
+  --ink: #0d0d0d;
+  --bar: #0d0d0d;
+  --bar-text: #ffffff;
+  --hi: #ffffff;
+  --lo: #9a9aa1;
+  --star: #d1d1d6;
+  --screen: #17171a;
+  --screen-text: #f4f4f6;
+  --link: #0d0d0d;
+}
+
+body {
+  background:
+    radial-gradient(circle at 8% 16%, rgba(13, 13, 13, .08) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 92% 34%, rgba(13, 13, 13, .06) 0 1.5px, transparent 2px),
+    linear-gradient(135deg, transparent 56%, rgba(13, 13, 13, .045) 56% 57%, transparent 57%),
+    var(--desk);
+  background-size: 26px 26px, 34px 34px, 390px 390px, auto;
+  font-family: "Inter", "IBM Plex Mono", ui-monospace, monospace;
+}
+
+body::before {
+  position: fixed;
+  z-index: 0;
+  top: -260px;
+  right: 8%;
+  width: 320px;
+  height: 980px;
+  transform: rotate(-35deg);
+  background: linear-gradient(135deg, rgba(13, 13, 13, .04), rgba(13, 13, 13, .09));
+  content: "";
+  pointer-events: none;
+}
+
+body::after {
+  position: fixed;
+  z-index: 0;
+  bottom: -210px;
+  left: -130px;
+  width: 390px;
+  height: 390px;
+  transform: rotate(45deg);
+  border: 2px solid rgba(13, 13, 13, .12);
+  background: rgba(13, 13, 13, .025);
+  content: "";
+  pointer-events: none;
+}
+
+main {
+  position: relative;
+  z-index: 2;
+  width: min(920px, calc(100% - 28px));
+  max-width: 920px;
+  padding-top: 28px;
+  gap: 22px;
+}
+
+h1,
+h2,
+h3,
+.bar,
+.menu a,
+.brand-title {
+  font-family: "Orbitron", "Pixelify Sans", ui-monospace, monospace;
+}
+
+.win {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--win) 92%, transparent);
+  box-shadow: 7px 7px 0 rgba(13, 13, 13, .12);
+  backdrop-filter: blur(8px);
+}
+
+.bar {
+  border-bottom: 2px solid var(--ink);
+  background: var(--bar);
+  color: var(--bar-text);
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.menu-btn,
+.back-btn,
+.keep-awake-btn,
+.tap-sync button,
+.search-box,
+.game-overlay button,
+.tag,
+.task,
+.play-btn,
+.halo-btn,
+.chat-input button {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 rgba(13, 13, 13, .12);
+  font-family: "Orbitron", "Pixelify Sans", ui-monospace, monospace;
+}
+
+.menu {
+  background: var(--win);
+  backdrop-filter: blur(10px);
+}
+
+.menu a {
+  border-left: 3px solid transparent;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+  border-left-color: var(--ink);
+  background: var(--ink);
+  color: var(--win);
+}
+
+.profile-bar {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  background: var(--win);
+  box-shadow: 5px 5px 0 rgba(13, 13, 13, .12);
+}
+
+.video-hero {
+  min-height: min(620px, calc(100vh - 100px));
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 8px 8px 0 rgba(13, 13, 13, .14);
+  background: #08080a;
+}
+
+.video-overlay {
+  background:
+    linear-gradient(135deg, rgba(244, 244, 246, .08), transparent 45%),
+    rgba(0, 0, 0, .72);
+}
+
+.video-content {
+  max-width: 720px;
+  padding: 28px;
+  border: 1px solid rgba(244, 244, 246, .38);
+  background: rgba(13, 13, 13, .58);
+  backdrop-filter: blur(6px);
+}
+
+.video-content h1 {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 900;
+  letter-spacing: -.04em;
+}
+
+.proj {
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.proj:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 10px 10px 0 rgba(13, 13, 13, .18);
+}
+
+.proj svg {
+  filter: grayscale(1);
+}
+
+.tag,
+.task,
+.say,
+.screen,
+.player,
+.lyrics-wrap,
+.game-container,
+.chat,
+.chat-input {
+  border-radius: 0;
+  border-color: var(--ink);
+}
+
+.screen,
+.player,
+.lyrics-wrap,
+.game-container {
+  box-shadow: 4px 4px 0 rgba(13, 13, 13, .12);
+}
+
+.song-card {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  background: var(--win);
+  box-shadow: 4px 4px 0 rgba(13, 13, 13, .12);
+}
+
+.song-card img {
+  filter: grayscale(.15) contrast(1.05);
+  border: 1px solid var(--ink);
+  border-radius: 0;
+}
+
+.search-box,
+.chat-input,
+.chat-input input,
+.keep-awake-btn,
+.back-btn,
+input:not([type="range"]):not([type="file"]),
+textarea,
+select {
+  border-radius: 0;
+}
+
+.play-btn {
+  background: var(--ink);
+  color: var(--win);
+  box-shadow: none;
+}
+
+.play-btn:active {
+  background: var(--win);
+  color: var(--ink);
+}
+
+.halo-btn {
+  background: var(--ink);
+  color: var(--win);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 rgba(13, 13, 13, .18);
+  animation: none;
+  font-family: "Orbitron", "Pixelify Sans", sans-serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.chat-input button {
+  background: var(--ink);
+  color: var(--win);
+  border-radius: 0;
+}
+
+.game-overlay {
+  background: rgba(13, 13, 13, .72);
+}
+
+.task {
+  background: var(--win);
+  color: var(--ink);
+  box-shadow: 4px 4px 0 rgba(13, 13, 13, .12);
+  font-family: "Orbitron", sans-serif;
+  text-transform: uppercase;
+}
+
+#tenka img {
+  filter: grayscale(.2) contrast(1.05) drop-shadow(4px 4px 0 rgba(13, 13, 13, .35));
+}
+
+.say {
+  border: 2px solid var(--ink);
+  background: var(--win);
+  color: var(--ink);
+  font-family: "Orbitron", sans-serif;
+}
+
+@media (max-width: 768px) {
+  body::before {
+    right: -70px;
+    width: 240px;
+  }
+
+  body::after {
+    bottom: -260px;
+    left: -190px;
+  }
+
+  main {
+    width: calc(100% - 20px);
+    padding: 14px 0 28px;
+  }
+
+  .win,
+  .profile-bar,
+  .video-hero {
+    box-shadow: 4px 4px 0 rgba(13, 13, 13, .12);
+  }
+
+  .video-hero {
+    min-height: calc(100vh - 40px);
+  }
+
+  .video-content {
+    bottom: 18px;
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .proj,
+  .halo-btn {
+    transition: none;
+  }
+}
